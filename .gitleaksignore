@@ -1,0 +1,2 @@
+# .gitleaksignore
+src/test/java/MockCredentialsTest.java
